@@ -3,7 +3,7 @@
 
 ## AIM
 To create the solid model from given drawing and section the solid model
-
+![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
 ## REQUIREMENTS: 
 1. Autodesk fusion 360
 2. Windows 10
